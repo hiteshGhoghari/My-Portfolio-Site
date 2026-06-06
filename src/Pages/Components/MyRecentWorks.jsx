@@ -392,9 +392,9 @@ const MyRecentWorks = () => {
                             border: 'none',
                             cursor: 'pointer',
                             textTransform: 'none',
+                            boxShadow:'none !important',
                             '&:hover': {
                                 transform: 'translateY(-2px)',
-                                boxShadow: '0 10px 30px rgba(229, 153, 125, 0.4)',
                             },
                         }}
                     >
