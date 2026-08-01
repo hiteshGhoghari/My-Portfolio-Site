@@ -148,14 +148,14 @@ const ContactUs = () => {
                 position: 'relative',
                 zIndex: '1',
                 overflow: 'hidden',
-                
+
             }}>
 
                 <Container>
 
                     <Box sx={{
 
-                       textAlign: 'center', marginBottom: { lg: '80px', md: '60px', sm: '48px', xs: '40px' }
+                        textAlign: 'center', marginBottom: { lg: '80px', md: '60px', sm: '48px', xs: '40px' }
 
                     }}>
 
@@ -276,7 +276,7 @@ const ContactUs = () => {
                                 fontSize: '16px',
 
                                 fontWeight: '300',
-                                marginBottom:"0",
+                                marginBottom: "0",
 
                                 '& a': {
 
@@ -307,12 +307,12 @@ const ContactUs = () => {
                                     alignItems: 'center',
                                     textAlign: 'center',
                                     gap: '16px',
-                                   
+
                                 }}>
                                     <Box className="contact-icon" sx={{
-                                        width: '50px',
-                                        height: '50px',
-                                        flexShrink:'0',
+                                        width: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        height: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        flexShrink: '0',
                                         borderRadius: '12px',
                                         background: 'rgba(229, 153, 125, 0.1)',
                                         border: '1px solid rgba(229, 153, 125, 0.2)',
@@ -321,12 +321,12 @@ const ContactUs = () => {
                                         justifyContent: 'center',
                                         transition: 'all 0.3s ease',
                                     }}>
-                                        <LocationOnIcon sx={{ fontSize: '28px', color: '#e5997d' }} />
+                                        <LocationOnIcon sx={{ fontSize: { lg: '28px', md: '24px', sm: '20px', xs: '20px' }, color: '#e5997d' }} />
                                     </Box>
                                     <Box>
                                         <Typography sx={{
                                             fontFamily: '"Plus Jakarta Sans", sans-serif',
-                                            fontSize: '18px',
+                                            fontSize: { lg: '18px', md: '16px', sm: '14px', xs: '12px' },
                                             fontWeight: 600,
                                             color: '#fff',
                                             mb: '8px',
@@ -362,9 +362,9 @@ const ContactUs = () => {
                                     gap: '16px',
                                 }}>
                                     <Box className="contact-icon" sx={{
-                                        width: '50px',
-                                        height: '50px',
-                                        flexShrink:'0',
+                                        width: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        height: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        flexShrink: '0',
                                         borderRadius: '12px',
                                         background: 'rgba(10, 191, 142, 0.1)',
                                         border: '1px solid rgba(10, 191, 142, 0.2)',
@@ -373,12 +373,12 @@ const ContactUs = () => {
                                         justifyContent: 'center',
                                         transition: 'all 0.3s ease',
                                     }}>
-                                        <EmailIcon sx={{ fontSize: '28px', color: '#0abf8e' }} />
+                                        <EmailIcon sx={{ fontSize: { lg: '28px', md: '24px', sm: '20px', xs: '20px' }, color: '#0abf8e' }} />
                                     </Box>
                                     <Box>
                                         <Typography sx={{
                                             fontFamily: '"Plus Jakarta Sans", sans-serif',
-                                            fontSize: '18px',
+                                            fontSize: { lg: '18px', md: '16px', sm: '14px', xs: '12px' },
                                             fontWeight: 600,
                                             color: '#fff',
                                             mb: '8px',
@@ -388,18 +388,18 @@ const ContactUs = () => {
                                         </Typography>
                                         <Typography sx={{
                                             fontFamily: '"Plus Jakarta Sans", sans-serif',
-                                            fontSize: '14px',
+                                            fontSize: { lg: '14px', md: '13px', sm: '12px', xs: '11px' },
                                             color: 'rgba(255, 255, 255, 0.7)',
                                             lineHeight: 1.6,
                                         }}>
-                                            <Link href="mailto:ghogharihitesh7@gmail.com" sx={{
+                                            <Link href="mailto:hitesh.ghoghari007@gmail.com" sx={{
                                                 color: 'inherit',
                                                 textDecoration: 'none',
                                                 '&:hover': {
                                                     color: '#0abf8e',
                                                 },
                                             }}>
-                                                ghogharihitesh7@gmail.com
+                                                hitesh.ghoghari007@gmail.com
                                             </Link>
                                         </Typography>
                                     </Box>
@@ -422,9 +422,9 @@ const ContactUs = () => {
                                     gap: '16px',
                                 }}>
                                     <Box className="contact-icon" sx={{
-                                        width: '50px',
-                                        height: '50px',
-                                        flexShrink:'0',
+                                        width: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        height: { lg: '50px', md: '45px', sm: '40px', xs: '35px' },
+                                        flexShrink: '0',
                                         borderRadius: '12px',
                                         background: 'rgba(124, 58, 237, 0.1)',
                                         border: '1px solid rgba(124, 58, 237, 0.2)',
@@ -433,12 +433,12 @@ const ContactUs = () => {
                                         justifyContent: 'center',
                                         transition: 'all 0.3s ease',
                                     }}>
-                                        <PhoneIcon sx={{ fontSize: '28px', color: '#7c3aed' }} />
+                                        <PhoneIcon sx={{ fontSize: { lg: '28px', md: '24px', sm: '20px', xs: '20px' }, color: '#7c3aed' }} />
                                     </Box>
                                     <Box>
                                         <Typography sx={{
                                             fontFamily: '"Plus Jakarta Sans", sans-serif',
-                                            fontSize: '18px',
+                                            fontSize: { lg: '18px', md: '16px', sm: '14px', xs: '12px' },
                                             fontWeight: 600,
                                             color: '#fff',
                                             mb: '8px',
@@ -448,7 +448,7 @@ const ContactUs = () => {
                                         </Typography>
                                         <Typography sx={{
                                             fontFamily: '"Plus Jakarta Sans", sans-serif',
-                                            fontSize: '14px',
+                                            fontSize: { lg: '14px', md: '13px', sm: '12px', xs: '11px' },
                                             color: 'rgba(255, 255, 255, 0.7)',
                                             lineHeight: 1.6,
                                         }}>

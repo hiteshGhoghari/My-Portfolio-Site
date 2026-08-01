@@ -6,12 +6,10 @@ import MyEducation from '../Components/MyEducation';
 import MySkills from '../Components/MySkills';
 import MyRecentWorks from '../Components/MyRecentWorks';
 import ContactUs from '../Components/ContactUs';
-import SliderSkill from '../Components/SliderSkill';
 const Home = () => {
     return (
         <>
             <HeroSection />
-            <SliderSkill />
             <WhatIDo />
             <MyExperience />
             <MyEducation />

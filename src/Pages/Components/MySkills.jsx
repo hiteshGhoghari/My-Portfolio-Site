@@ -14,8 +14,9 @@ import MuiImg from '../../assets/image/materialui.png'
 import TailwindImg from '../../assets/image/tailwindcss.png'
 import SASSImg from '../../assets/image/sass.png'
 import AntImg from '../../assets/image/ant.png'
-import ShapeCircle from '../../assets/image/section-bg-shape-1.png'
 import AngularImg from '../../assets/image/angular.png'
+import WordpressImg from '../../assets/image/wordpress.png'
+import ShopifyImg from '../../assets/image/shopify.png'
 /* ── Skill data grouped by category ── */
 
 const categories = [
@@ -43,6 +44,8 @@ const skillGroups = [
             { name: 'JavaScript', img: JSImg },
             { name: 'jQuery', img: JQImg },
             { name: 'SASS', img: SASSImg },
+            { name: 'Shopify', img: ShopifyImg },
+            { name: 'WordPress', img: WordpressImg },
         ],
     },
     {
@@ -182,23 +185,6 @@ const MySkills = () => {
                 padding: { lg: '100px 0', md: '80px 0', sm: '60px 0', xs: '50px 0' },
                 position: 'relative',
                 zIndex: '1',
-                '&:after': {
-                    content: "''",
-                    backgroundImage: `url(${ShapeCircle})`,
-                    width: '250px',
-                    height: '250px',
-                    display: { lg: 'block', md: 'block', sm: 'block', xs: 'none' },
-                    position: 'absolute',
-                    top: '-150px',
-                    right: '60px',
-                    zIndex: '-1',
-                    opacity: '0.1',
-                    backgroundPosition: 'left top',
-                    backgroundSize: 'contain',
-                    backgroundRepeat: 'no-repeat',
-                    animation: 'stonerotate 10s infinite linear',
-                    animationDirection: 'alternate',
-                },
             }}>
                 <Container maxWidth="lg">
                     <Box sx={{

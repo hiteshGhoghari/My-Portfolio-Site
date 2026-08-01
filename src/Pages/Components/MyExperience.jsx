@@ -1,11 +1,10 @@
-import { Box, Container, Grid2, Typography, useMediaQuery, useTheme } from '@mui/material'
 import React from 'react'
-import ShapeCircle from '../../assets/image/section-bg-shape-6.png'
+import { Box, Container, Grid2, Typography, useMediaQuery, useTheme } from '@mui/material'
 
 const experienceData = [
     {
         company: 'Logix Built Solutions Limited',
-        role: 'Web Design Lead',
+        role: 'Asst. Design Lead',
         period: '2020 – Present',
         badge: 'Current',
         badgeBg: 'rgba(229,153,125,0.13)',
@@ -18,7 +17,7 @@ const experienceData = [
         company: 'Tecocraft Infusion PVT LTD.',
         role: 'Sr. Web Designer',
         period: '2019 – 2020',
-        badge: '1 yr',
+        badge: '1.5 yr',
         badgeBg: 'rgba(55,138,221,0.1)',
         badgeColor: '#7ec8ff',
         accent: '#378ADD',
@@ -28,8 +27,8 @@ const experienceData = [
     {
         company: 'Deep Technologies',
         role: 'Web Designer',
-        period: '2018 – 2019',
-        badge: '1 yr',
+        period: '2017 – 2019',
+        badge: '1.5 yr',
         badgeBg: 'rgba(29,158,117,0.1)',
         badgeColor: '#4dd4a8',
         accent: '#1D9E75',
@@ -67,40 +66,6 @@ const MyExperience = () => {
                 position: 'relative',
 
                 zIndex: '1',
-
-                '&:after': {
-
-                    content: "''",
-
-                    backgroundImage: `url(${ShapeCircle})`,
-
-                    width: '250px',
-
-                    height: '250px',
-
-                    display: { lg: 'block', md: 'block', sm: 'block', xs: 'none' },
-
-                    position: 'absolute',
-
-                    top: '-150px',
-
-                    left: '60px',
-
-                    zIndex: '-1',
-
-                    opacity: '0.1',
-
-                    backgroundPosition: 'left top',
-
-                    backgroundSize: 'contain',
-
-                    backgroundRepeat: 'no-repeat',
-
-                    animation: 'stonerotate 10s infinite linear',
-
-                    animationDirection: 'alternate',
-
-                },
 
             }}>
 
@@ -240,7 +205,7 @@ const MyExperience = () => {
 
                                         { dot: '#e5997d', val: '3', lbl: 'Companies' },
 
-                                        { dot: '#378ADD', val: '80+', lbl: 'Projects delivered' },
+                                        { dot: '#378ADD', val: '50+', lbl: 'Projects delivered' },
 
                                         { dot: '#1D9E75', val: 'Lead', lbl: 'Current role level' },
 

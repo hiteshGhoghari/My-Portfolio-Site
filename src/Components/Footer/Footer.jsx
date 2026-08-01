@@ -10,7 +10,7 @@ import BrandLogo from '../../assets/image/Logo.svg';
 const navItems = [
     { name: 'Home', path: '/' },
     { name: 'About Us', path: '/about' },
-    { name: 'Services', path: '/services' },
+    { name: 'Services', path: '/service' },
     { name: 'Portfolio', path: '/portfolio' },
     { name: 'Contact', path: '/contact' }
 ];
@@ -23,8 +23,8 @@ const useFul = [
 
 const socialLinks = [
     { name: 'LinkedIn', icon: LinkedinIcon, url: 'https://www.linkedin.com/in/hitesh-ghoghari-97b497135' },
-    { name: 'Instagram', icon: InstagramIcon, url: 'https://instagram.com' },
-    { name: 'Facebook', icon: FacebookIcon, url: 'https://facebook.com' }
+    { name: 'Instagram', icon: InstagramIcon, url: 'https://www.instagram.com/hitesh_07__' },
+    { name: 'Facebook', icon: FacebookIcon, url: 'https://www.facebook.com/hitesh.ghoghari07' }
 ];
 
 const Footer = () => {
@@ -41,14 +41,14 @@ const Footer = () => {
 
     const handleNewsletterSubmit = async (e) => {
         e.preventDefault();
-        
+
         // Validate email
         if (!email.trim()) {
             setStatus('error');
             setMessage('Please enter your email address');
             return;
         }
-        
+
         if (!validateEmail(email)) {
             setStatus('error');
             setMessage('Please enter a valid email address');
@@ -63,25 +63,25 @@ const Footer = () => {
         try {
             // Simulate network delay
             await new Promise(resolve => setTimeout(resolve, 1500));
-            
+
             // Here you would make an actual API call
             // const response = await fetch('/api/newsletter', {
             //     method: 'POST',
             //     headers: { 'Content-Type': 'application/json' },
             //     body: JSON.stringify({ email })
             // });
-            
+
             // For demo, we'll just simulate success
             setStatus('success');
             setMessage('Successfully subscribed! Check your inbox.');
             setEmail('');
-            
+
             // Reset success message after 5 seconds
             setTimeout(() => {
                 setStatus('idle');
                 setMessage('');
             }, 5000);
-            
+
         } catch (error) {
             setStatus('error');
             setMessage('Something went wrong. Please try again.');
@@ -167,7 +167,7 @@ const Footer = () => {
                         </Grid2>
 
                         {/* Quick Links */}
-                        <Grid2 size={{ lg: 2, md: 2, sm: 6, xs: 6 }}>
+                        <Grid2 size={{ lg: 4, md: 4, sm: 6, xs: 6 }}>
                             <Box sx={{
                                 marginBottom: { lg: '30px', md: '25px', sm: '20px', xs: '20px' }
                             }}>
@@ -217,8 +217,88 @@ const Footer = () => {
                             </Box>
                         </Grid2>
 
+                        {/* Connect Social Links */}
+                        <Grid2 size={{ lg: 4, md: 4, sm: 6, xs: 6 }}>
+                            <Box sx={{
+                                marginBottom: { lg: '30px', md: '25px', sm: '20px', xs: '20px' }
+                            }}>
+                                <Typography sx={{
+                                    color: '#fff',
+                                    fontSize: { lg: '18px', md: '17px', sm: '16px', xs: '15px' },
+                                    fontWeight: '600',
+                                    marginBottom: '20px',
+                                    position: 'relative',
+                                    paddingBottom: '10px',
+                                    '&::after': {
+                                        content: '""',
+                                        position: 'absolute',
+                                        bottom: 0,
+                                        left: 0,
+                                        width: '40px',
+                                        height: '2px',
+                                        background: '#e5997d',
+                                    },
+                                }} variant="h6">
+                                    Connect Social Links
+                                </Typography>
+                                <Box sx={{
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    gap: '12px',
+                                    '& a': {
+                                        color: '#ADADAD',
+                                        fontSize: { lg: '15px', md: '14px', sm: '14px', xs: '13px' },
+                                        fontWeight: '300',
+                                        textDecoration: 'none',
+                                        transition: 'all 0.3s ease',
+                                        display: 'flex',
+                                        gap: '14px',
+                                        alignItems: 'center',
+                                        width: 'fit-content',
+                                        '&:hover': {
+                                            color: '#e5997d',
+                                            transform: 'translateX(5px)',
+                                        },
+                                    },
+                                }}>
+                                    {socialLinks.map((social) => (
+                                        <a
+                                            key={social.name}
+                                            href={social.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            aria-label={social.name}
+                                        >
+                                            <Box sx={{
+                                                width: { lg: '38px', md: '36px', sm: '34px', xs: '32px' },
+                                                height: { lg: '38px', md: '36px', sm: '34px', xs: '32px' },
+                                                border: '1px solid rgba(7, 180, 187, 0.3)',
+                                                background: 'rgba(22, 24, 24, 0.8)',
+                                                borderRadius: '4px',
+                                                transition: 'all 0.3s ease',
+                                                display: 'flex',
+                                                alignItems: "center",
+                                                justifyContent: 'center',
+                                                '& img': {
+                                                    width: '18px',
+                                                    height: '18px',
+                                                    filter: 'brightness(0) invert(1)',
+                                                    transition: 'filter 0.3s ease',
+                                                },
+                                            }}>
+                                                <img src={social.icon} alt={social.name} />
+                                            </Box>
+                                            <Typography>{social.name}</Typography>
+                                        </a>
+                                    ))}
+                                </Box>
+                            </Box>
+                        </Grid2>
+
                         {/* Useful Links */}
-                        <Grid2 size={{ lg: 2, md: 2, sm: 6, xs: 6 }}>
+                        <Grid2 size={{ lg: 4, md: 4, sm: 6, xs: 6 }} sx={{
+                            display: 'none'
+                        }}>
                             <Box sx={{
                                 marginBottom: { lg: '30px', md: '25px', sm: '20px', xs: '20px' }
                             }}>
@@ -269,7 +349,9 @@ const Footer = () => {
                         </Grid2>
 
                         {/* Newsletter */}
-                        <Grid2 size={{ lg: 4, md: 4, sm: 12, xs: 12 }}>
+                        <Grid2 size={{ lg: 4, md: 4, sm: 12, xs: 12 }} sx={{
+                            display: 'none'
+                        }}>
                             <Box sx={{
                                 marginBottom: { lg: '30px', md: '25px', sm: '20px', xs: '20px' }
                             }}>
@@ -368,7 +450,7 @@ const Footer = () => {
                                             {status === 'loading' ? 'Subscribing...' : 'Subscribe'}
                                         </Button>
                                     </Box>
-                                    
+
                                     {/* Error Message */}
                                     {status === 'error' && (
                                         <Typography sx={{
@@ -382,7 +464,7 @@ const Footer = () => {
                                             ⚠ {message}
                                         </Typography>
                                     )}
-                                    
+
                                     {/* Success Message */}
                                     {status === 'success' && (
                                         <Typography sx={{
@@ -401,8 +483,8 @@ const Footer = () => {
                                             ✓ {message}
                                         </Typography>
                                     )}
+                                </Box>
                             </Box>
-                        </Box>
                         </Grid2>
                     </Grid2>
                 </Container>
@@ -418,7 +500,7 @@ const Footer = () => {
                     <Box sx={{
                         display: 'flex',
                         alignItems: 'center',
-                        justifyContent: 'space-between',
+                        justifyContent: 'center',
                         flexDirection: { lg: 'row', md: 'row', sm: 'column', xs: 'column' },
                         gap: { lg: 0, md: 0, sm: '20px', xs: '20px' },
                     }}>
@@ -444,7 +526,7 @@ const Footer = () => {
 
                         {/* Social Links */}
                         <Box sx={{
-                            display: 'flex',
+                            display: 'none',
                             alignItems: 'center',
                             gap: '12px',
                         }}>
@@ -511,10 +593,10 @@ const Footer = () => {
                 onClick={scrollToTop}
                 sx={{
                     position: 'fixed',
-                    bottom: '30px',
-                    right: '30px',
-                    background: '#e5997d',
-                    color: '#000',
+                    bottom: { lg: '30px', md: '30px', sm: '40px', xs: '40px' },
+                    right: { lg: '30px', md: '30px', sm: '20px', xs: '20px' },
+                    background: '#07B4BB',
+                    color: '#fff',
                     width: { lg: '56px', md: '52px', sm: '48px', xs: '44px' },
                     height: { lg: '56px', md: '52px', sm: '48px', xs: '44px' },
                     opacity: showBackToTop ? 1 : 0,

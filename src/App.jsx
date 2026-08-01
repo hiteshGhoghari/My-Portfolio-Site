@@ -3,6 +3,10 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Layout from "./Components/Layout/Layout";
 import Home from "./Pages/Home/Home";
 import Contact from "./Pages/Contact/Contact";
+import Portfolio from "./Pages/Portfolio/Portfolio";
+import About from "./Pages/About/About";
+import ScrollToTop from "./Pages/Components/ScrollToTop";
+import Service from "./Pages/Service/Service";
 function App() {
   // useEffect(() => {
   //   document.addEventListener('contextmenu', (e) => e.preventDefault());  // Right click disabled
@@ -27,10 +31,14 @@ function App() {
   return (
     <>
       <Router>
+        <ScrollToTop />
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
             <Route path="contact" element={<Contact />} />
+            <Route path="portfolio" element={<Portfolio />} />
+            <Route path="about" element={<About />} />
+            <Route path="service" element={<Service />} />
           </Route>
           <Route path="*" element={<h1>404 - Page Not Found</h1>} />
         </Routes>

@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Box, Container, Button, Grid2, Typography, Chip } from '@mui/material';
 import CallMadeRoundedIcon from '@mui/icons-material/CallMadeRounded';
 import LaunchIcon from '@mui/icons-material/Launch';
@@ -7,7 +8,7 @@ import WebIcon from '@mui/icons-material/Web';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import SpaIcon from '@mui/icons-material/Spa';
 import SportsBarIcon from '@mui/icons-material/SportsBar';
-import Yaoweliness from '../../assets/image/yaoweliness.png';
+import Nnebeus from '../../assets/image/onebeus.png';
 import Bookfreelancer from '../../assets/image/bookfreelancer.png';
 import Nextmatchup from '../../assets/image/nextmatchup.png';
 import Vinhuset from '../../assets/image/vinhuset.png';
@@ -42,10 +43,10 @@ const MyRecentWorks = () => {
     const projects = [
         {
             id: 'yaowellness',
-            title: 'Yao Wellness',
-            description: 'Yao Wellness blends Traditional Chinese Massage techniques with modern wellness practices to create a calm, effective, and approachable experience. Our goal is simple: help you feel better in your body and more balanced in your life.',
-            image: Yaoweliness,
-            url: 'https://yaowellness.com',
+            title: 'Nebeus',
+            description: 'Nebeus has grown from a pioneering crypto-lending platform to a comprehensive financial app offering multi-currency payments, crypto-friendly IBANs, and cryptocurrency services.',
+            image: Nnebeus,
+            url: 'https://nebeus.com/',
             category: 'Wellness Platform',
             icon: <SpaIcon />,
             tech: ['React', 'Node.js', 'MongoDB'],
@@ -129,7 +130,7 @@ const MyRecentWorks = () => {
                     filter: 'blur(60px)',
                     animationDelay: '1s',
                 }} />
-                
+
                 <Box className="morph-shape" sx={{
                     position: 'absolute',
                     bottom: '20%',
@@ -158,7 +159,7 @@ const MyRecentWorks = () => {
                         </Typography>
 
                         <Typography variant="h2" sx={{
-                           fontFamily: '"Plus Jakarta Sans", sans-serif',
+                            fontFamily: '"Plus Jakarta Sans", sans-serif',
                             fontSize: { lg: '54px', md: '46px', sm: '38px', xs: '30px' },
                             fontWeight: 700,
                             color: 'transparent',
@@ -212,7 +213,7 @@ const MyRecentWorks = () => {
                 <Container maxWidth="lg">
                     <Grid2 container spacing={{ lg: 4, md: 3, sm: 3, xs: 2 }}>
                         {projects.map((project, index) => (
-                            <Grid2 
+                            <Grid2
                                 key={project.id}
                                 size={{ xs: 12, sm: 6, md: 6, lg: 4 }}
                                 ref={(el) => (projectRefs.current[index] = el)}
@@ -223,8 +224,8 @@ const MyRecentWorks = () => {
                                     transform: visibleProjects.has(project.id) ? 'translateY(0)' : 'translateY(30px)',
                                     transition: 'all 0.6s ease-out',
                                     transitionDelay: `${index * 0.1}s`,
-                                    border:'0',
-                                    backgroundColor:'transparent'
+                                    border: '0',
+                                    backgroundColor: 'transparent'
                                 }}
                             >
                                 <Box
@@ -277,7 +278,7 @@ const MyRecentWorks = () => {
                                                 objectPosition: 'center',
                                             }}
                                         />
-                                        
+
                                         {/* Image Overlay */}
                                         <Box className="project-overlay" sx={{
                                             position: 'absolute',
@@ -287,7 +288,7 @@ const MyRecentWorks = () => {
                                             transition: 'opacity 0.3s ease',
                                         }} />
 
-                                        
+
 
                                         {/* Launch Icon */}
                                         <Box className="launch-icon" sx={{
@@ -373,8 +374,8 @@ const MyRecentWorks = () => {
                     animationDelay: '0.8s',
                 }}>
                     <Button
-                        component="a"
-                        href="#"
+                        component={Link}
+                        to="/portfolio"
                         className="btn-cv glow-effect"
                         sx={{
                             display: 'inline-flex',
@@ -392,7 +393,7 @@ const MyRecentWorks = () => {
                             border: 'none',
                             cursor: 'pointer',
                             textTransform: 'none',
-                            boxShadow:'none !important',
+                            boxShadow: 'none !important',
                             '&:hover': {
                                 transform: 'translateY(-2px)',
                             },
