@@ -173,10 +173,7 @@ const HeroSection = () => {
                     position: 'relative',
                     zIndex: 2,
                     mx: 'auto',
-
                 }}>
-
-
                     <Grid2 container spacing={4} alignItems="center">
                         {/* Left Column - Text Content */}
                         <Grid2 size={{ xs: 12, sm: 12, md: 6, lg: 6 }}>
