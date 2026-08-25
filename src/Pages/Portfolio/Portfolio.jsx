@@ -15,6 +15,9 @@ import Nextmatchup from '../../assets/image/nextmatchup.png'
 import Vinhuset from '../../assets/image/vinhuset.png'
 import Rosswaldhuette from '../../assets/image/rosswaldhuette.png'
 import Longlife from '../../assets/image/longlife.png'
+import Tradeonecrm from '../../assets/image/tradeonecrm.png';
+import Growvia from '../../assets/image/growvia.png';
+import Panditsnearme from '../../assets/image/panditsnearme.png';
 
 const Portfolio = () => {
     const navigate = useNavigate()
@@ -35,6 +38,42 @@ const Portfolio = () => {
     }, [])
 
     const projects = [
+        {
+            id: 'tradeonecrm',
+            title: 'TradeOneCRM',
+            description: 'TradeOneCRM is a CRM platform that helps businesses manage their sales and marketing processes. It provides a comprehensive suite of tools for sales and marketing teams to manage their leads, customers, and campaigns.',
+            image: Tradeonecrm,
+            url: 'https://tradeonecrm.com/',
+            category: 'Product',
+            subCategory: 'CRM',
+            icon: <WebIcon />,
+            tech: ['React', 'Next.js', 'Tailwind'],
+            color: '#ff751f'
+        },
+        {
+            id: 'panditsnearme',
+            title: 'Pandits Near Me',
+            description: 'Pandits Near Me is an online platform that connects users with experienced pandits for poojas, astrology readings, and spiritual services. It bridges the gap between traditional religious practices and modern convenience, allowing users to find, book, and consult with verified pandits easily and securely from anywhere.',
+            image: Panditsnearme,
+            url: 'https://panditsnearme.com/',
+            category: 'Product',
+            subCategory: 'Spiritual Platform',
+            icon: <WebIcon />,
+            tech: ['React', 'Next.js', 'Tailwind'],
+            color: '#f8cf9e'
+        },
+        {
+            id: 'growvia',
+            title: 'Growvia',
+            description: 'Growvia is a SaaS platform that helps businesses manage their sales and marketing processes. It provides a comprehensive suite of tools for sales and marketing teams to manage their leads, customers, and campaigns.',
+            image: Growvia,
+            url: 'https://growvia.social/',
+            category: 'Product',
+            subCategory: 'SaaS',
+            icon: <WebIcon />,
+            tech: ['React', 'Next.js', 'Tailwind'],
+            color: '#20d7b8'
+        },
         {
             id: 'nebeus',
             title: 'Nebeus',
@@ -109,7 +148,7 @@ const Portfolio = () => {
         }
     ]
 
-    const categories = ['All', 'Web Apps', 'Websites', 'E-commerce']
+    const categories = ['All', 'Web Apps', 'Websites', 'E-commerce', 'Product']
 
     // Filter projects based on category and search query
     const filteredProjects = projects.filter(project => {

@@ -5,8 +5,8 @@ const experienceData = [
     {
         company: 'Logix Built Solutions Limited',
         role: 'Asst. Design Lead',
-        period: '2020 – Present',
-        badge: 'Current',
+        period: '2020 – 2026',
+        badge: '6 yr',
         badgeBg: 'rgba(229,153,125,0.13)',
         badgeColor: '#e5997d',
         accent: '#e5997d',
